@@ -1,15 +1,13 @@
 # Welcome to the CMPE_295B_HiC wiki!
 
-# RoadMap:
-
-## HiCPlus
+## RoadMap to HiCPlus:
 
 ### Pre-reqs:
 - Setup the HiC for training, at least 2 instances, one for working and the other for backup
 - Understand the Project and the baseline model.
 - Understand the [hic-data-analysis-bootcamp](https://github.com/hms-dbmi/hic-data-analysis-bootcamp)
 
-
+### Steps:
 1. Acquire Data
 > Create a generalized module to load data using the straw library and output the required format
 
